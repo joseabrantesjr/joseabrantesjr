@@ -1,4 +1,4 @@
-Estudante de BICT na UFLA, ex-operador de ETE/ETA. Construo ferramentas em **Python** para
+Estudante de BICT na UFLA (rumo a Engenharia de Materiais). Construo ferramentas em **Python** para
 segurança da informação, automação acadêmica e análise de dados.
 
 ## Projeto em destaque
