@@ -9,7 +9,7 @@ automação acadêmica, análise de dados e segurança da informação.
 - **[Horario_SIG_UFLA](https://github.com/joseabrantesjr/Horario_SIG_UFLA)**:
   extrai a grade horária do SIG/UFLA e gera arquivos `.csv` e `.ics`
   para Google Agenda e Apple Calendar. [Demo](https://joseabrantesjr.github.io/Horario_SIG_UFLA/)
-- **[flask.password.manager](https://github.com/joseabrantesjr/flask.password.manager)**:
+- **[Cofre de Senhas](https://joseabrantesjr.github.io/cofre-senhas/)**:
   gerenciador de senhas em Flask com criptografia Fernet.
 - **[LavaNotifica](https://github.com/joseabrantesjr/LavaNotifica)**:
   simulação de um sistema embarcado que avisa por Telegram o fim do
