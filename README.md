@@ -1,7 +1,7 @@
 # Olá, eu sou o José 
 
 Estudante de BICT na UFLA (rumo a Engenharia de Materiais).
-Ex-operador de ETE/ETA, hoje construo ferramentas em **Python** para
+Hoje construo ferramentas em **Python** para
 automação acadêmica, análise de dados e segurança da informação.
 
 ## Projetos em destaque
