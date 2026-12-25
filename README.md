@@ -1,30 +1,29 @@
-# Olá, eu sou o José 
+Estudante de BICT na UFLA, ex-operador de ETE/ETA. Construo ferramentas em **Python** para
+segurança da informação, automação acadêmica e análise de dados.
 
-Estudante de BICT na UFLA (rumo a Engenharia de Materiais).
-Hoje construo ferramentas em **Python** para
-automação acadêmica, análise de dados e segurança da informação.
+## Projeto em destaque
 
-## Projetos em destaque
+### 🔐 [Cofre de Senhas](https://github.com/joseabrantesjr/cofre-senhas) · [página do projeto](https://joseabrantesjr.github.io/cofre-senhas/)
 
-- **[Horario_SIG_UFLA](https://github.com/joseabrantesjr/Horario_SIG_UFLA)**:
-  extrai a grade horária do SIG/UFLA e gera arquivos `.csv` e `.ics`
-  para Google Agenda e Apple Calendar. [Demo](https://joseabrantesjr.github.io/Horario_SIG_UFLA/)
-- **[Cofre de Senhas](https://joseabrantesjr.github.io/cofre-senhas/)**:
-  gerenciador de senhas em Flask com criptografia Fernet.
-- **[LavaNotifica](https://github.com/joseabrantesjr/LavaNotifica)**:
-  simulação de um sistema embarcado que avisa por Telegram o fim do
-  ciclo de máquinas de lavar coletivas (Física Experimental I, UFLA).
+Gerenciador de senhas gratuito, open source (MIT) e self-hosted, com Argon2id, AES-256-GCM,
+Docker e HTTPS local. Nasceu de um erro meu: a v1 teve a chave de criptografia publicada no
+histórico do Git. Reescrevi tudo e documentei o que aprendi, com testes, CI com `gitleaks`
+e `bandit`, e uma política de segurança honesta sobre as limitações.
+
+## Outros projetos
+
+- **[Horario_SIG_UFLA](https://github.com/joseabrantesjr/Horario_SIG_UFLA)**: extrai a grade horária do SIG/UFLA e gera `.csv` e `.ics` para Google Agenda e Apple Calendar. [Demo](https://joseabrantesjr.github.io/Horario_SIG_UFLA/)
+- **[LavaNotifica](https://github.com/joseabrantesjr/LavaNotifica)**: simulação de um sistema embarcado que avisa por Telegram o fim do ciclo de máquinas de lavar coletivas.
 
 ## Foco atual
 
-- Análise de dados
-- Criptografia aplicada e boas práticas de segurança
-- Primeiras contribuições open source
+Criptografia aplicada e boas práticas de segurança · análise de dados · primeiras contribuições open source.
 
 ## Stack
 
-Python · Flask · Pandas · NumPy · SQL · JavaScript · Git · Docker
+Python · Flask · SQLite · Docker · GitHub Actions · Pandas · NumPy · SQL · JavaScript · Git
 
 ## Contato
 
+Aberto a conversas sobre estágio e projetos open source.
 [LinkedIn](https://www.linkedin.com/in/joseabrantesjr/) · [Site](https://joseabrantesjr.github.io/)
