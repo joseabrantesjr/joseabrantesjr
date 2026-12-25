@@ -1,6 +1,6 @@
-# Olá, eu sou o José 👋
+# Olá, eu sou o José 
 
-Estudante de BICT na UFLA (rumo a Engenharia Química, de Materiais ou Física).
+Estudante de BICT na UFLA (rumo a Engenharia de Materiais).
 Ex-operador de ETE/ETA, hoje construo ferramentas em **Python** para
 automação acadêmica, análise de dados e segurança da informação.
 
@@ -17,7 +17,7 @@ automação acadêmica, análise de dados e segurança da informação.
 
 ## Foco atual
 
-- Análise de dados ambientais e de saneamento
+- Análise de dados
 - Criptografia aplicada e boas práticas de segurança
 - Primeiras contribuições open source
 
